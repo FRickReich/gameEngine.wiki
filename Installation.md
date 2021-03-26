@@ -1,1 +1,0 @@
-Installing the game engine is pretty easy, just download the sourcecode, and place the ./src folder in your project directory.
