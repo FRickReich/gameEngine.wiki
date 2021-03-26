@@ -1,0 +1,1 @@
+Installing the game engine is pretty easy, just download the sourcecode, and place it in your project directory.
